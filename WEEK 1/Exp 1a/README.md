@@ -147,7 +147,7 @@ lp file1
 ```
 
 # Output:
-![LP](images/ipfile.png)
+![iP](images/ipfile.png)
 
 ```bash
 # 19. Display manual of a command
