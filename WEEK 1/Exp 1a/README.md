@@ -248,7 +248,7 @@ cat > file1
 ```
 
 # Output:
-![Create File](images/catfilename.png)
+![Create File](images/cat filename.png)
 
 ```bash
 # 31. Display file contents
@@ -256,7 +256,7 @@ cat file1
 ```
 
 # Output:
-![Display File](images/catdisplay.png)
+![Display File](images/cat display.png)
 
 ```bash
 # 32. Append contents to a file
@@ -264,7 +264,7 @@ cat >> file1
 ```
 
 # Output:
-![Append File](images/catappend.png)
+![Append File](images/cat append.png)
 
 ```bash
 # 33. Copy a file
