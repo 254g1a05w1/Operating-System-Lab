@@ -60,7 +60,7 @@ cal 2026
 ```
 
 # Output:
-![Year Calendar](images/cal year.png)
+![Year Cal](images/cal year.png)
 
 ```bash
 # 8. Display calendar of a specific month and year
@@ -99,7 +99,7 @@ uname
 ```
 
 # Output:
-![Uname](images/uname.png)
+![uname](images/uname.png)
 
 ```bash
 # 13. Display kernel version
@@ -107,7 +107,7 @@ uname -r
 ```
 
 # Output:
-![Kernel Version](images/uname -r.png)
+![Kernel Version](images/uname-r.png)
 
 ```bash
 # 14. Display node name
@@ -115,7 +115,7 @@ uname -n
 ```
 
 # Output:
-![Node Name](images/uname -n.png)
+![Node Name](images/uname-n.png)
 
 ```bash
 # 15. Display given text
@@ -147,7 +147,7 @@ lp file1
 ```
 
 # Output:
-![LP](images/lpfile.png)
+![LP](images/ipfile.png)
 
 ```bash
 # 19. Display manual of a command
@@ -155,7 +155,7 @@ man ls
 ```
 
 # Output:
-![Manual](images/manls.png)
+![Manual](images/man ls.png)
 
 ```bash
 # 20. Display command history
@@ -163,7 +163,7 @@ history
 ```
 
 # Output:
-![History](images/history.png)
+![history](images/history.png)
 
 ```bash
 # 21. Exit
@@ -198,7 +198,7 @@ mkdir dir1 dir2
 ```
 
 # Output:
-![Multiple Directories](images/mkdirdir1.png)
+![Multiple Directories](images/mkdir dir1.png)
 
 ```bash
 # 25. Change directory
