@@ -159,7 +159,7 @@ cat testfile.txt
 ```
 
 ## OUTPUT
-![OUTPUT](images/exp2.png)
+![OUTPUT](./Exp%202/images/EXP2.png)
 
 
 ## RESULT
