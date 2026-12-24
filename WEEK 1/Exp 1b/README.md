@@ -2,10 +2,11 @@ EXPERIMENT 1(b): SIMULATE UNIX COMMANDS
 AIM
 To simulate UNIX commands like cp, ls, grep, touch and cat using C programming.
 
-1. CP COMMAND
-Source Code (cp.c)
-#include <stdio.h>
+## 1. CP COMMAND
 
+### Source Code (cp.c)
+
+```bash
 int main()
 {
     FILE *fp1, *fp2;
@@ -46,14 +47,23 @@ int main()
 
     return 0;
 }
-Execution
+### Execution
+
+```bash
 gcc cp.c -o cp
 ./cp
-Output
-cp.png
+```
 
-2. LS COMMAND
-Source Code (ls.c)
+### Output
+
+![cp](images/cp.png)
+
+## 2. LS COMMAND
+
+### Source Code (ls.c)
+
+```bash
+
 #include <stdio.h>
 #include <dirent.h>
 
@@ -81,14 +91,24 @@ int main()
 
     return 0;
 }
-Execution
+
+### Execution
+
+```bash
 gcc ls.c -o ls
 ./ls
-Output
-ls.png
+```
 
-3. GREP COMMAND
-Source Code (grep.c)
+### Output
+![ls](images/ls.png)
+
+## 3. GREP COMMAND
+
+### Source Code (grep.c)
+
+```bash
+
+
 #include <stdio.h>
 #include <string.h>
 
@@ -124,14 +144,24 @@ int main()
     fclose(fp);
     return 0;
 }
-Execution
+
+### Execution
+
+```bash
 gcc grep.c -o grep
 ./grep
-Output
-grep.png
+```
 
-4. TOUCH COMMAND
-Source Code (touch.c)
+### Output
+![grep](images/grep.png)
+
+## 4. TOUCH COMMAND
+
+### Source Code (touch.c)
+
+```bash
+#include <stdio.h>
+
 #include <stdio.h>
 
 int main()
@@ -156,14 +186,22 @@ int main()
 
     return 0;
 }
-Execution
+### Execution
+
+```bash
 gcc touch.c -o touch
 ./touch
-Output
-touch.png
+```
 
-5. CAT COMMAND
-Source Code (cat.c)
+### Output
+![touch](images/touch.png)
+
+
+## 5. CAT COMMAND
+
+### Source Code (cat.c)
+
+```bash
 #include <stdio.h>
 
 int main()
@@ -194,11 +232,14 @@ int main()
 
     return 0;
 }
-Execution
+### Execution
+
+```bash
 gcc cat.c -o cat
 ./cat
-Output
-cat.png
+```
 
+### Output
+![cat](images/cat.png)
 RESULT
 Thus, the UNIX commands cp, ls, grep, touch and cat were successfully simulated using C programming.
